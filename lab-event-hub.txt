@@ -1,0 +1,58 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Event Hub</title>
+</head>
+<body>
+<header>
+    <h1>Event Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="#upcoming-events">Upcoming Events</a></li>
+            <li><a href="#past-events">Past Events</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="upcoming-events">
+        <h2>Upcoming Events</h2>
+        <article>
+            <h3>Comic Con Spring Edition 2025</h3>
+            <p>Kick off the year with the Spring Edition of East European Comic Con at Romexpo, Bucharest. Dive into a world of comics, anime, gaming, and cosplay with guest panels, gaming tournaments, artist showcases, and exclusive merchandise. A perfect warm-up for fans of all ages!</p>
+        </article>
+        <article>
+            <h3>Comic Con Main Edition 2025</h3>
+            <p>The Main Edition of EECC returns to the National Arena in Bucharest for the ultimate pop culture experience. Meet your favorite celebrities, watch breathtaking cosplay competitions, explore the Artist Alley, and test your skills in eSports and tabletop gaming. This is the biggest fandom celebration in Eastern Europe!</p>
+        </article>
+    </section>
+    <section id="past-events">
+        <h2>Past Events</h2>
+        <article>
+            <h3>Comic Con 2024 – Spring Edition</h3>
+            <p>Held at Romexpo, the 2024 Spring Edition welcomed thousands of fans with special appearances from actors, creators, and game developers. The cosplay scene lit up the venue, while fans enjoyed immersive experiences, workshops, and themed merchandise.</p>
+            <img
+          src="https://comic-con.ro/wp-content/uploads/2025/02/EECC-day-1WR-236.webp"
+          alt="comic con spring 2024"
+        />
+        </article>
+        <article>
+            <h3>Comic Con 2024 – Main Edition September</h3>
+            <p>The biggest edition yet! Held at National Arena, Comic Con 2024 brought in record-breaking crowds, unforgettable panels, gaming launches, and massive fan meet-ups. From Star Wars to Studio Ghibli, every fandom found its place.</p>
+            <img
+          src="https://blog.teen.artout.ro/wp-content/uploads/2024/09/image-1.png"
+          alt="Comic con autumm 2024"
+        />
+        </article>
+
+    </section>
+</main>
+
+</body>
+</html>
+
+** end of index.html **
+
